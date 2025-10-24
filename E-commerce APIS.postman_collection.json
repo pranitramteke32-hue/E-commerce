@@ -1,0 +1,175 @@
+{
+	"info": {
+		"_postman_id": "0c69312c-7262-4b85-be1b-b99cffde1f00",
+		"name": "E-commerce APIS",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "49521967",
+		"_collection_link": "https://pranitramteke32-2126667.postman.co/workspace/pranitramteke32's-Workspace~29d5f4ab-109d-4bfe-8e81-96210177da05/collection/49521967-0c69312c-7262-4b85-be1b-b99cffde1f00?action=share&source=collection_link&creator=49521967"
+	},
+	"item": [
+		{
+			"name": "Get Orders by Status",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8080/api/orders?status=SHIPPED",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"api",
+						"orders"
+					],
+					"query": [
+						{
+							"key": "status",
+							"value": "SHIPPED"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Placed an Order",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"items\": [\r\n    {\r\n      \"productId\": \"P003\",\r\n      \"quantity\": 2,\r\n      \"price\": 100.0\r\n    },\r\n    {\r\n      \"productId\": \"P004\",\r\n      \"quantity\": 1,\r\n      \"price\": 50.0\r\n    }\r\n  ]\r\n}\r\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8080/api/orders",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"api",
+						"orders"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get Order Details by ID",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8080/api/orders/a55b639c-1464-4200-a8eb-599c2b1199b4",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"api",
+						"orders",
+						"a55b639c-1464-4200-a8eb-599c2b1199b4"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "List All Orders",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8080/api/orders",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"api",
+						"orders"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Update Order Status",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "PUT",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8080/api/orders/a55b639c-1464-4200-a8eb-599c2b1199b4/status?status=SHIPPED",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"api",
+						"orders",
+						"a55b639c-1464-4200-a8eb-599c2b1199b4",
+						"status"
+					],
+					"query": [
+						{
+							"key": "status",
+							"value": "SHIPPED"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Cancel Order",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "POST",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8080/api/orders/a55b639c-1464-4200-a8eb-599c2b1199b4/cancel",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"api",
+						"orders",
+						"a55b639c-1464-4200-a8eb-599c2b1199b4",
+						"cancel"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
