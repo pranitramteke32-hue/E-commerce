@@ -1,0 +1,5 @@
+package com.example.orderprocessing.scheduler;
+
+public class OrderStatusScheduler {
+
+}
